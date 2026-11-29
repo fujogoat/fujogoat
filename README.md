@@ -6,8 +6,7 @@ im anti harassment so if that bothers u just block me
 [rentry](https://rentry.co/fortunesleep)  │  [matching](https://rentry.co/genshitsu)  │  [listography](https://listography.com/meloshie)  │ [send me nice messages](https://marshmallow-qa.com/hs5pm4yik3115v6)
 
 
-<img width="45" height="68" alt="tumblr_573bf8f06007760fb9e3bc386c2eb8ca_27e2b629_75" src="https://github.com/user-attachments/assets/9427b9f2-0a76-4049-ba70-0d74b2b9954c" />
-
+<img width="400" height="300" alt="HXVIWE-aAAAvPFS" src="https://github.com/user-attachments/assets/794c78bf-567f-42db-a3d8-92602301f6d7" />
 
 <p align="center">
 
