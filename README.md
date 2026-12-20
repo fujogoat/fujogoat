@@ -5,9 +5,10 @@ im anti harassment so if that bothers u just block me
 
 [rentry](https://rentry.co/fortunesleep)  │  [listography](https://listography.com/meloshie) 
 
-<img width="400" height="300" alt="HXVIWE-aAAAvPFS" src="https://github.com/user-attachments/assets/794c78bf-567f-42db-a3d8-92602301f6d7" />
+<img width="400" height="235" alt="HXVIWE-aAAAvPFS" src="https://pbs.twimg.com/media/HS6xvFTW8AAO5_P?format=jpg&name=large" /> @IOSHIEEE
 
-<p align="center">
+<p align="center"> 
+  
 
 
 
